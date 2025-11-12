@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+wordcloud
+squarify
+plotly
+altair
+openpyxl  # needed if you read Excel files
